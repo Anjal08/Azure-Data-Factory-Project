@@ -1,0 +1,16 @@
+{
+	"name": "Anjalidatafactorydl",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "25467106-4a1e-45cf-8633-c4d6ee673466",
+		"tenantId": "1fa7f2de-d254-4d81-8bad-8938c33d1a11"
+	}
+}

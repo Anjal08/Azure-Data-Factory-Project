@@ -1,0 +1,15 @@
+{
+	"name": "ls_onPremFile",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "FileServer",
+		"typeProperties": {
+			
+		},
+		"connectVia": {
+			"referenceName": "Anjali-SelfHosted",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
